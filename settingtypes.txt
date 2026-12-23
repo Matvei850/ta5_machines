@@ -1,0 +1,2 @@
+# Experience points needed to use the TA5 machines (0 = no limit)
+ta5_machines_expoints (TA5 machines experience points) int 15 0 1000
